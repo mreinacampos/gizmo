@@ -631,6 +631,13 @@
 #define SINK_GRAVACCRETION 9                // use 'normal' Bondi-Hoyle accretion rate
 #endif
 #if (CLUSTER_SINK_ACCRETION == 1) // adative accretion radius, gravitational capture of gas particles (same criteria as mergers)
+#define SINK_GRAVACCRETION 9
+#define SINK_GRAVCAPTURE_FIXEDSINKRADIUS // modify grav capture to Bate-style, fixed (in time) sink radius based on SF neighbor distance, plus angular momentum criterion
+#endif
+#if (CLUSTER_SINK_ACCRETION == 3) // adative accretion radius, gravitational capture of gas particles (same criteria as mergers)
+#define SINK_GRAVCAPTURE_GAS
+#endif
+#if (CLUSTER_SINK_ACCRETION == 4) // adative accretion radius, gravitational capture of gas particles (same criteria as mergers)
 #define SINK_GRAVCAPTURE_GAS
 #define SINK_GRAVCAPTURE_FIXEDSINKRADIUS // modify grav capture to Bate-style, fixed (in time) sink radius based on SF neighbor distance, plus angular momentum criterion
 #endif
